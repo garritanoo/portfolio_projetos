@@ -4,236 +4,319 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="pt-BR">
 	<head>
-		<title>Portfolio de Análise de Dados</title>
+		<title>Juarez Miguel | Analista de Dados & Business Intelligence</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			/* Paleta Lovable Dark Mode */
+			body, #wrapper, #main, #sidebar {
+				background-color: #0B0D10 !important;
+				color: #94A3B8 !important;
+			}
+
+			h1, h2, h3, h4, h5, h6, strong, b {
+				color: #F8FAFC !important;
+			}
+
+			p, li {
+				color: #94A3B8;
+			}
+
+			/* Header e linhas de destaque */
+			#header {
+				border-bottom-color: #14B8A6 !important;
+			}
+
+			header.major > :last-child {
+				border-bottom-color: #14B8A6 !important;
+			}
+
+			/* Badge de disponibilidade */
+			.status-badge {
+				display: inline-block;
+				background-color: rgba(20, 184, 166, 0.12);
+				color: #2DD4BF;
+				border: 1px solid rgba(20, 184, 166, 0.35);
+				padding: 0.35em 0.9em;
+				border-radius: 999px;
+				font-size: 0.8em;
+				font-weight: 600;
+				letter-spacing: 0.04em;
+				margin-bottom: 1.2em;
+			}
+
+			/* Botões */
+			.button {
+				box-shadow: inset 0 0 0 2px #14B8A6 !important;
+				color: #14B8A6 !important;
+				border-radius: 6px;
+			}
+
+			.button:hover {
+				background-color: rgba(20, 184, 166, 0.14) !important;
+				color: #2DD4BF !important;
+				box-shadow: inset 0 0 0 2px #2DD4BF !important;
+			}
+
+			.button.primary {
+				background-color: #14B8A6 !important;
+				color: #0B0D10 !important;
+				box-shadow: none !important;
+			}
+
+			.button.primary:hover {
+				background-color: #2DD4BF !important;
+				color: #0B0D10 !important;
+			}
+
+			/* Ícones da seção Habilidades */
+			.features article .icon:before {
+				color: #14B8A6 !important;
+			}
+
+			.features article .icon:after {
+				border-color: #1E242E !important;
+				background-color: #14181F !important;
+			}
+
+			/* Cards de Projetos */
+			.posts article {
+				background-color: #14181F;
+				border: 1px solid #1E242E;
+				border-radius: 10px;
+				padding: 1.75em;
+				margin-bottom: 2em;
+			}
+
+			.project-category {
+				display: block;
+				font-size: 0.75em;
+				font-weight: 700;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+				color: #14B8A6;
+				margin-bottom: 0.5em;
+			}
+
+			/* Container responsivo 16:9 para Embed do Power BI ou Print */
+			.dashboard-embed {
+				position: relative;
+				width: 100%;
+				aspect-ratio: 16 / 9;
+				background-color: #0B0D10;
+				border: 1px solid #1E242E;
+				border-radius: 8px;
+				overflow: hidden;
+				margin-bottom: 1.5em;
+			}
+
+			.dashboard-embed iframe,
+			.dashboard-embed img {
+				width: 100%;
+				height: 100%;
+				border: 0;
+				object-fit: cover;
+				display: block;
+			}
+
+			/* Tags de ferramentas */
+			.tech-tags {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5em;
+				list-style: none;
+				padding: 0;
+				margin: 1em 0 1.5em 0;
+			}
+
+			.tech-tags li {
+				background-color: #0B0D10;
+				border: 1px solid #1E242E;
+				color: #CBD5E1;
+				font-size: 0.8em;
+				padding: 0.25em 0.75em;
+				border-radius: 6px;
+			}
+
+			/* Divisórias e links */
+			section, .posts article:before, .posts article:after, ul.contact li {
+				border-color: #1E242E !important;
+			}
+
+			ul.contact li:before {
+				color: #14B8A6 !important;
+			}
+
+			a {
+				color: #14B8A6;
+				border-bottom-color: transparent;
+			}
+
+			a:hover {
+				color: #2DD4BF !important;
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
-			<div id="wrapper">
+		<div id="wrapper">
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+			<!-- Main -->
+			<div id="main">
+				<div class="inner">
 
-							<!-- Header -->
-								<header id="header">
-									<a href="index.html" class="logo"><strong>Portfolio de Projetos</strong> de Ciência de Dados</a>
-									<ul class="icons"></ul>
-								</header>
+					<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo"><strong>Juarez Miguel</strong> | Analista de Dados & Business Intelligence</a>
+						<ul class="icons">
+							<li><a href="https://github.com/garritanoo" class="icon brands fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/garritanoo" class="icon brands fa-linkedin-in" target="_blank"><span class="label">LinkedIn</span></a></li>
+						</ul>
+					</header>
 
-							<!-- Banner -->
-								<section id="banner">
-									<div class="content">
-										<header>
-											<h1>Olá, seja bem vindo (a) ao meu portfólio de
-												projetos de Ciência de Dados.
-												<br />
-											</h1>
-										</header>
-										<p>Nessa página, eu demonstro as minhas habilidades de resolver problemas de negócio utilizando
-											conceitos e ferramentas da Ciência de Dados, através de projetos com dados públicos.
-											Sinta-se à vontade para entrar em contato através dos links no final da página.
-										</p>
-									</div>
-									<span class="image object">
-										<img src="images/perfil_portfolio.jpg" alt="Imagem de Perfil Para Linkedin" />
-									</span>
-								</section>
-
-									<!-- SOBRE MIM  -->
-								<section>
-									<header class="main">
-										<h1>Sobre Mim</h1>
-									</header>
-
-									<!-- Content -->
-										<h2 id="content">Meu nome é Juarez Garritano</h2>
-										<p>Graduado em Publicidade e Propaganda pela Anhanguera - RJ, com mais de 3 (três) anos de experiência na área de criação.</p>
-										<p>Com o crescimento da área de TI, fui incentivado a procurar cursos que dessem base para ingressar no mercado de trabalho.
-										Procurei um curso que fosse semelhante ao Design Gráfico, logo fiz Web Designer e em seguida Front End, PHP e MySQL.  
-										Tive a oportunidade de atuar nessas áreas, mas não era o que eu queria.</p>
-										<p>E há mais de um ano a Ciência de Dados entrou na minha vida, me dediquei
-										e resolvi fazer a transição de carreira para me tornar Cientista de Dados…</p>
-										<p>Um grande desafio! Mas um Cientista de Dados adquire habilidades analíticas
-										e técnicas para extrair insights e informar a tomada de decisões por meio da análise de dados. </p>
-										<p>Nada impede que o design e a ciência de dados andem alinhados, para resolução de problemas e a conversão 
-										de dados em insights. </p>
-										<p>Cada projeto concluído um degrau é alcançado.</p>
-								</section>
-
-							<!-- HABILIDADES -->
-								<section>
-									<header class="major">
-										<h2>HABILIDADES</h2>
-									</header>
-									<div class="features">
-										<article>
-											<span class="icon fa-gem"></span>
-											<div class="content">
-												<h3>Linguagem de Programação</h3>
-												<ul>
-													<li>Python com foco em análise de dados</li>
-													<li>Pensamento estratégico</li>
-													<li>Conceitos ETL</li>
-												</ul>
-											</div>
-										</article>
-<!-- 										<article>
-											<span class="icon solid fa-paper-plane"></span>
-											<div class="content">
-												<h3>Estatística e Machine Learning</h3>
-												<ul>
-													<li>Estatística descritiva (localização, dispersão, assimetria, kurtosis, densidade)</li>
-													<li>Algoritmo, Regressão, classificação, clusterização e “learn to rank”</li>
-													<li>Técnicas de balanceamento dos dados, seleção de atributos e redução de dimensionalidade</li>
-													<li>Métricas de performance dos algoritmos (RMSE, MAE, MAPE, Confusion Matrix, Precisão, Recall, Curva ROC, Curva Lift, AUC, Silhouette Score, DB-Index)</li>
-													<li>Pacotes de Machine Learning (SkLearn e Scipy)</li>
-												</ul>
-											</div>
-										</article> -->
-										<article>
-											<span class="icon solid fa-rocket"></span>
-											<div class="content">
-												<h3>Visualização de Dados</h3>
-												<ul>
-													<li>Matplotlib e Seaborn</li>
-													<li>Streamlit</li>
-												</ul>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-signal"></span>
-											<div class="content">
-												<h3>Engenharia de Software</h3>
-												<ul>
-													<li>Streamlit
-													<li>Streamlit Cloud</li>
-												</ul>
-											</div>
-										</article>
-									</div>
-								</section>
-
-								<!-- EXPERIÊNCIAS -->
-								
-								<section>
-									<header class="main">
-										<h1>Experiências</h1>
-									</header>
-
-									<!-- Content -->
-										<h2 id="content">2 projetos completos de Ciência de Dados</h2>
-										<p>Construção de soluções de dados para problemas de negócio, próximos dos desafios reais das empresas, utilizando dados públicos de competição de Ciência de Dados, onde eu abordo o problema desde a concepção do desafio de negócio até a publicação do algoritmo treinando em produção, utilizando ferramentas de Cloud Computing</p>
-								</section>
-
-							<!-- PROJETOS -->
-								<section>
-									<header class="major">
-										<h2>Projetos em Ciência de Dados</h2>
-									</header>
-									<div class="posts">
-										<article>
-											<a href="#" class="image"><img src="images/the_food_market.jpg" alt="" /></a>
-											<h3>Cury Company - Painel de Gerenciamento de Marketplace de Delivery de Comida</h3>
-											<p>
-												Nesse projeto os conceitos de Programação em Python, manipulação de dados,
-												pensamentos estratégicos e lógica de negócio, junto com ferramentas de
-												desenvolvimento web como o Streamlit e Github, foram usados para desenvolver
-												um painel gerencial com as principais métricas de uma empresa marketplace de delivery de comida na Índia.
-											</p>
-											<p>
-												O resultado final do projeto foi um painel hospedado em um ambiente Cloud e disponibilizado através
-												de um link web. O painel pode ser acessado por qualquer dispositivo conectado a internet.
-											</p>
-											<h4>Ferramentas utilizadas no projeto:</h4>
-											<ul>
-												<li>Python</li>
-												<li>Jupyter Lab</li>
-												<li>Terminal</li>
-												<li>Streamlit</li>
-												<li>Streamlit Cloud</li>
-												<li>Github</li>												
-											</ul>
-											<ul class="actions">
-												<li><a href="https://garritanoo-cury-company.streamlit.app/" class="button" target="_blank">Streamlit Dashboard</a></li>
-											</ul>
-										</article>
-											<article>
-											<a href="#" class="image"><img src="images/restaurant.png" alt="" /></a>
-											<h3>Fome Zero - Painel de Gerenciamento de Marketplace de Restaurantes</h3>
-											<p>  
-												Nesse projeto os conceitos de Programação em Python, manipulação de dados,
-												pensamentos estratégicos e lógica de negócio, junto com ferramentas de
-												desenvolvimento web como o Streamlit e Github, foram usados para desenvolver
-												um painel gerencial com as principais métricas de uma empresa marketplace de restaurantes, onde o usuário
-												tem a possibilidade de pesquisar e escolher o restaurante mais próximo.
-											</p>
-											<p>
-												O resultado final do projeto foi um painel hospedado em um ambiente Cloud e disponibilizado através
-												de um link web. O painel pode ser acessado por qualquer dispositivo conectado a internet.
-											</p>
-											<h4>Ferramentas utilizadas no projeto:</h4>
-											<ul>
-												<li>Python</li>
-												<li>Jupyter Lab</li>
-												<li>Terminal</li>
-												<li>Streamlit</li>
-												<li>Streamlit Cloud</li>
-												<li>Github</li>												
-											</ul>
-											<ul class="actions">
-												<li><a href="https://garritanoo-fome-zero.streamlit.app/" class="button" target="_blank">Streamlit Dashboard</a></li>
-											</ul>
-										</article>
-<!-- 										<article>
- 											<a href="#" class="image"><img src="images/data_science.jpg" alt="" /></a>
-											<h3>Identificação de imóveis para compra
-												 e revenda a fim de Maximizar o lucro
-											</h3>
-											<p>Identificação de imóveis abaixo do preço médio de venda e definição do preço ideal de
-												revenda, a partir de uma análise exploratória de dados em Python
-											</p>
-											<h4>Ferramentas utilizadas no projeto:</h4>
-											<ul>
-												<li>Python, Pandas, Numpy e Seaborn</li>
-												<li>Anaconda, Pycharm e Jupyter Notebook</li>
-												<li>Mapas interativos com Plotly e Folium</li>
-												<li>Heroku Cloud</li>
-												<li>Streamlit Python Framework Web</li>
-											</ul>
-											<ul class="actions">
-												<li><a href="#" class="button">Streamlit Dashboard</a></li>
-											</ul>
-										</article> -->
-									</div>
-								</section>
-
-								<!-- CONTATO -->
-								<section>
-									<header class="major">
-										<h2>Entre em Contato</h2>
-									</header>
-									<ul class="contact">
-										<li class="icon solid fa-envelope"><a href="#">garritanoo@gmail.com</a></li>
-										<li class="icon brands fa-linkedin">LinkedIn: <a href="http://https://www.linkedin.com/in/garritanoo" target="_blank">Juarez Garritano</a></li>
-									</ul>
-								</section>
-
+					<!-- Banner -->
+					<section id="banner">
+						<div class="content">
+							<span class="status-badge">● Disponível para estágios e posições júnior em Dados & BI</span>
+							<header>
+								<h1>Transformo dados brutos em decisões de negócio.</h1>
+							</header>
+							<p>
+								Portfólio de projetos em <strong>Business Intelligence, Análise de Dados e Visualização Estratégica</strong>. 
+								Aqui apresento soluções completas — da extração e tratamento (ETL) à modelagem dimensional e criação de dashboards interativos em <strong>Power BI, SQL e Python</strong>.
+							</p>
+							<ul class="actions">
+								<li><a href="#projetos" class="button primary">Ver Dashboards</a></li>
+								<li><a href="#contato" class="button">Entrar em Contato</a></li>
+							</ul>
 						</div>
-					</div>
-			</div>
+						<span class="image object">
+							<img src="images/perfil_portfolio.jpg" alt="Juarez Miguel - Analista de Dados" />
+						</span>
+					</section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+					<!-- SOBRE MIM -->
+					<section id="sobre">
+						<header class="major">
+							<h2>Sobre Mim</h2>
+						</header>
+						<h3>Juarez Miguel Garritano</h3>
+						<p>
+							Graduado em Comunicação Social (Publicidade e Propaganda) e graduando em <strong>Sistemas de Informação pela Universidade UNISINOS</strong>, uno experiência prévia em Design Gráfico, Web Design e Desenvolvimento Front-end à análise de dados e Business Intelligence.
+						</p>
+						<p>
+							Essa combinação permite construir soluções analíticas completas: desde a limpeza, estruturação (ETL) e modelagem relacional (Star Schema) até o storytelling visual e a experiência do usuário em dashboards gerenciais voltados à tomada de decisão.
+						</p>
+					</section>
 
-	</body>
-</html>
+					<!-- HABILIDADES -->
+					<section id="habilidades">
+						<header class="major">
+							<h2>Habilidades Técnicas</h2>
+						</header>
+						<div class="features">
+							<article>
+								<span class="icon solid fa-chart-bar"></span>
+								<div class="content">
+									<h3>Business Intelligence & Visualização</h3>
+									<ul>
+										<li>Microsoft Power BI Desktop & Power BI Service</li>
+										<li>Power Query (ETL) e Linguagem DAX</li>
+										<li>Modelagem Dimensional (Star Schema) e Storytelling de Dados</li>
+									</ul>
+								</div>
+							</article>
+							<article>
+								<span class="icon solid fa-database"></span>
+								<div class="content">
+									<h3>Programação & Banco de Dados</h3>
+									<ul>
+										<li>Python (Pandas, NumPy, Matplotlib, Seaborn)</li>
+										<li>SQL (Consultas analíticas, joins, agregações)</li>
+										<li>Streamlit para aplicações interativas de dados</li>
+									</ul>
+								</div>
+							</article>
+							<article>
+								<span class="icon solid fa-code-branch"></span>
+								<div class="content">
+									<h3>Versionamento & Web</h3>
+									<ul>
+										<li>Git e GitHub (documentação técnica e portfólio)</li>
+										<li>HTML5, CSS3 e fundamentos de UX/UI</li>
+										<li>Excel Avançado e definição de KPIs de negócio</li>
+									</ul>
+								</div>
+							</article>
+						</div>
+					</section>
+
+					<!-- PROJETOS POWER BI -->
+					<section id="projetos">
+						<header class="major">
+							<h2>Dashboards em Power BI</h2>
+						</header>
+						<div class="posts">
+
+							<!-- Projeto Power BI 1 -->
+							<article>
+								<div class="dashboard-embed">
+									<!-- SUBSTITUA a tag <img> abaixo pelo <iframe> de "Publicar na Web" do Power BI Service quando quiser embutir ao vivo -->
+									<img src="images/dashboard_comercial.jpg" alt="Dashboard Comercial e Faturamento" />
+								</div>
+								<span class="project-category">Comercial & Vendas</span>
+								<h3>Análise Comercial e Faturamento</h3>
+								<p>
+									Painel executivo desenvolvido para acompanhar a evolução de faturamento, custos, lucro e desempenho por categoria e região, permitindo identificar gargalos de margem e oportunidades de crescimento.
+								</p>
+								<ul class="tech-tags">
+									<li>Power BI</li>
+									<li>Power Query</li>
+									<li>DAX</li>
+									<li>Star Schema</li>
+									<li>KPIs Comerciais</li>
+								</ul>
+								<ul class="actions">
+									<li><a href="https://github.com/garritanoo" class="button primary" target="_blank">Ver Repositório</a></li>
+								</ul>
+							</article>
+
+							<!-- Projeto Power BI 2 -->
+							<article>
+								<div class="dashboard-embed">
+									<img src="images/dashboard_financeiro.jpg" alt="Dashboard Financeiro e Margem" />
+								</div>
+								<span class="project-category">Financeiro</span>
+								<h3>Dashboard Financeiro e Margem</h3>
+								<p>
+									Consolidação de indicadores financeiros com foco em receita líquida, margem operacional e acompanhamento mensal de resultados, substituindo controles manuais por uma visão gerencial automatizada.
+								</p>
+								<ul class="tech-tags">
+									<li>Power BI</li>
+									<li>DAX</li>
+									<li>Power Query</li>
+									<li>Margem Bruta</li>
+									<li>ETL</li>
+								</ul>
+								<ul class="actions">
+									<li><a href="https://github.com/garritanoo" class="button primary" target="_blank">Ver Repositório</a></li>
+								</ul>
+							</article>
+
+							<!-- Projeto Power BI 3 -->
+							<article>
+								<div class="dashboard-embed">
+									<img src="images/dashboard_operacoes.jpg" alt="Indicadores de Operações e Desempenho" />
+								</div>
+								<span class="project-category">Operações</span>
+								<h3>Indicadores de Desempenho Operacional</h3>
+								<p>
+									Monitoramento de métricas operacionais e eficiência de processos com filtros dinâmicos por período e segmento, apoiando a identificação rápida de desvios e planos de ação.
+								</p>
+								<ul class="tech-tags">
+									<li>Power BI</li>
+									<li>
